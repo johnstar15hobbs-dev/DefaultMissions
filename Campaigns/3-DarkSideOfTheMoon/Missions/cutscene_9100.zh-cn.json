@@ -1,0 +1,13 @@
+{
+  "StartInOrbit": false,
+  "ScheduledLaunchTime": "1965-03-23T08:24:00",
+  "InitialTimeToRetrograde": "02:30:00",
+  "MissionCommands": [],
+  "MissionGoals": [],
+  "MissionActivities": [],
+  "SpaceProgram": 9000,
+  "Id": 9100,
+  "ID": "1ad1b591-7349-4388-b15d-aaef5c506c3a",
+  "Title": "纯氧",
+  "Description": "Patrick 和他的乘组一整天都在进行全流程着装演练。这艘全新的阿波罗飞船似乎出现了一些问题，团队正全力排查原因。作为后备乘组，你和你的团队将前往发射控制中心全程监督此次演练。"
+}

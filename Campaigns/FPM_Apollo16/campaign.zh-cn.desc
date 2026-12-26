@@ -1,0 +1,100 @@
+{
+    "fullPathDescriptionFile": null,
+    "campaignPath": null,
+    "Title": "Apollo 16 - Flight Plan Mode",
+    "TileBackgroundImage": "tileBg.png",
+    "PageBackgroundImage": "pageBg.png",
+    "Sections": [
+        {
+            "Type": 2,
+            "Data": "rntycon_banner.png",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "欢迎来到 RNTYCON 2025：1.0 正式版发布派对——一场献给《REENTRY》社区与玩家们的线上盛会。\r\n\r\n作为本次活动的一部分，我们开放了“飞行计划模式（Flight Plan Mode）”，方便大家抢先体验这一全新概念。\r\n\r\n在挑战本任务前，你应当对阿波罗指令舱已经相当熟悉。我建议你先完成阿波罗指令舱学院以及常规战役。\r\n\r\n本次活动期间我一共推出了三种不同引导程度的飞行计划模式，欢迎大家亲自试飞，并告诉我你最喜欢哪一种。它们之间的主要区别在于任务对玩家操作引导的细致程度。",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "开发中内容：这是《Reentry - A Space Flight Simulator》面向 2.0 版本的特性，目前尚处于早期开发阶段。我目前正在努力让游戏能够飞出与真实任务相近的轨迹，但在具体事件节点（例如信号丢失 LOS、信号捕获 AOS 以及月球明暗界线等）上仍会存在一定偏差。随着游戏从 1.0 向 2.0 迈进，我会持续改进这一部分。其目标并不是做到分毫不差，而是让你能体验到接近真实任务的飞行流程。\n\n距离 2.0 越近，这项任务的还原度就会越高。",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "本任务经过专门设置，让你从阿波罗 16 号发射当日的真实日期与时间出发，直接在发射台上完成进舱准备并体验阿波罗 16 号风格的任务流程。其主要目的是让你在没有大量地面控制中心与乘组语音对话的情况下，自主飞完一次类似的登月任务。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "飞行计划模式",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "本任务将你与地面控制中心之间的通信精简到了最低限度，整体体验相比历史战役更接近自由飞行模式。系统仍会发送少量提示信息，建议必要操作流程、点火参数及关键任务节点，但是否严格遵循则由你自己决定。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "飞行计划",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "任务平板（Mission Pad）中包含一份汇总了关键任务参数、点火时间表、事件节点等信息的任务检查单。你可以在 Mission Pad -> Checklists -> (AoH) Command Module -> Mission: Mission Details 中找到它。\r\n\r\n你也可以通过游戏内的飞行文档平板（按 SHIFT+M 切换开关）找到阿波罗 16 号飞行计划及其他相关资料的链接。请注意，诸如飞行途中舱外活动（in-flight EVA）等特性目前尚未支持/模拟。",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "Missions/MissionChecklists/A16_MissionDetails/1.png",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "阿波罗 16 号的任务剖面是一次载人登月任务：由土星 5 号将 CSM 与 LM 送入地球轨道；TLI 点火后，CSM/LM 与 S-IVB 级分离并提取出登月舱，随后 CSM/LM 组合体飞往月球，最终由 LM 降落在月球表面。\r\n\r\n关于各项点火的更多细节请参见下文。本模式不要求执行任何中途修正（MCC）点火。\r\n\r\n",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "Missions/MissionChecklists/A16_MissionDetails/2.png",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "Missions/MissionChecklists/A16_MissionDetails/3.png",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "Missions/MissionChecklists/A16_MissionDetails/4.png",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "月相：在任务期间，月相将从蛾眉月（4 月 16 日，可见度 11%）逐渐变化为满月（4 月 27 日，可见度 100%）。",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "\r\n注意：请使用游戏内任务平板（Mission Pad）中提供的检查单，它们基于阿波罗 15 号与阿波罗 16 号检查单制作，与阿波罗 16 号实际使用的流程基本一致。同时请记住，这只是我尽最大努力让你飞出接近真实阿波罗 16 号轨迹的还原。实际飞行中难免会出现与历史任务不同的偏差，请结合游戏提供的环境与事件，按照自己的节奏去驾驭任务（切勿试图死板地照搬每一步历史数据）。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "任务",
+            "Value": 0
+        }
+    ],
+    "Missions": [
+        {
+            "missionIndex": 0,
+            "Program": 2,
+            "FileName": "Missions/mission1.json",
+            "Title": "阿波罗 16 号（进舱准备）",
+            "CampaignProgressInfo": "阿波罗 16 号位于发射台上（进舱阶段）。"
+        }
+    ],
+    "CompletionMessage": "恭喜你完成了本飞行计划任务！",
+    "Hidden": true
+}

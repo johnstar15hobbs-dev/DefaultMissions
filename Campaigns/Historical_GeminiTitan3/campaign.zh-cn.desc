@@ -1,0 +1,73 @@
+{
+    "fullPathDescriptionFile": null,
+    "campaignPath": null,
+    "Title": "Gemini-Titan 3",
+    "DisplayTitle": "双子座-泰坦 3 号",
+    "TileBackgroundImage": "",
+    "PageBackgroundImage": "pageBg.png",
+    "Sections": [
+        {
+            "Type": 0,
+            "Data": "任务目标",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "主要目标\r\n1. 验证双子座飞船的载人轨道飞行能力，并进一步验证飞船及运载火箭系统是否满足后续载人任务要求。\r\n\r\n2. 演示并评估全球测控网对飞船和乘组的协同保障运行能力。\r\n\r\n3. 评估双子座飞船的设计及其对乘组操作表现的影响。\r\n\r\n4. 演示并评估使用轨道姿态与机动系统 (OAMS) 在轨机动飞船的能力。\r\n\r\n5. 演示控制再入飞行弹道与落点的能力。\r\n\r\n6. 评估以下飞船系统的性能：\r\na. 乘组工位控制与显示系统\r\nb. 环境控制系统\r\nc. 双子座宇航服\r\nd. 制导与控制系统\r\ne. 供电与时序系统\r\nf. 推进系统\r\ng. 通信与跟踪系统\r\nh. 火工品系统\r\ni. 仪表系统\r\nj. 食品、饮水与废物管理系统\r\nk. 着陆与回收系统\r\n\r\n7. 演示载人飞船的系统检查、发射前及发射程序。\r\n\r\n8. 回收飞船并评估回收系统性能。\r\n\r\n\r\n次要目标\r\n1. 评估以下飞船系统：\r\na. 航天员装备\r\nb. 生物医学仪器\r\nc. 个人卫生设施\r\n\r\n2. 执行以下科学实验：\r\na. 海胆卵生长实验\r\nb. 辐射与失重环境对血液的影响\r\nc. 再入黑障通信实验\r\n\r\n3. 在轨拍摄常规地球摄影资料。\r\n",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "飞行计划",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "flightplan.png",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "任务详情",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "指令长：Gus Grissom\r\n飞行员：John Young\r\n飞船名称：The Molly Brown（莫莉·布朗号）\r\n运载火箭：Titan II（泰坦 2 号）\r\n发射日期：1965-03-23\r\n发射场：美国卡纳维拉尔角\r\n\r\n任务起始：\r\nT-15 分钟最终检查\r\n",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "重要提示",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "除非任务指令明确要求，否则请勿自行 RUN（运行）检查单。任务指令会一步步引导你完成所有操作。这是一项历史还原任务，旨在在游戏机制允许的范围内尽可能真实地重现当年飞行过程。\r\n\r\n《Reentry》设计的是一艘包含所有主要双子座特征的通用型座舱，因此电压、电流、弹道参数等部分读数可能会与真实历史录音中的数值有所出入。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "任务列表",
+            "Value": 0
+        }
+    ],
+    "Missions": [
+        {
+            "missionIndex": 0,
+            "Program": 1,
+            "FileName": "Missions/gt3.json",
+            "Title": "双子座-泰坦 3 号",
+            "CampaignProgressInfo": "首次双子座载人飞行任务。"
+        },
+        {
+            "missionIndex": 1,
+            "Program": 1,
+            "FileName": "Missions/gt3-stripped.json",
+            "Title": "双子座-泰坦 3 号（无通话版）",
+            "CampaignProgressInfo": "这是该任务的自由飞行版本，供你自行手动对照飞行计划游玩。所有任务通话与系统故障均已移除。"
+        }
+    ],
+    "CompletionMessage": "",
+    "Hidden": true
+}

@@ -1,0 +1,165 @@
+{
+    "fullPathDescriptionFile": null,
+    "campaignPath": null,
+    "ID": "ade16a87-6ef6-43a2-87c6-c6d40e7fe73d",
+    "Title": "Campaign 4: The End of the Decade",
+    "DisplayTitle": "战役 4：十年之末",
+    "TileBackgroundImage": "tileBg.png",
+    "PageBackgroundImage": "pageBg.png",
+    "Sections": [
+        {
+            "Type": 1,
+            "Data": "十年的期限已越来越近。八年前人类首次载人航天飞行拉开序幕，并许下了在这个十年结束前将航天员送上月球的誓言。自那时起，世界经历了翻天覆地的变化——我们见证了技术上的飞跃、惨痛的牺牲以及辉煌的成就。水星计划与双子座计划一步步铺就了通往今日的道路。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "登月舱",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "登月舱（LM）已经研制完成，并在你上次任务之后的几次飞行中接受了全面检验。它在地球轨道与月球轨道的各项测试中均获得了圆满成功。如今只剩下最后一项任务：月球着陆。",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "奔月之旅漫长而艰辛，期间将经历无数关键环节。三名航天员将乘坐指令/服务舱（CSM）启程，它携带着登月舱（LM）一同前往月球；当合适的时机到来时，两名航天员将进入登月舱，驾驶它安全降落在月球土壤之上。",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "Lunar_Module_diagram.png",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "登月舱分为两级。其中一级称为上升段（Ascent Stage），是飞船的加压舱段，航天员就在其中操控飞船；下降段（Descent Stage）则是带有橙色隔热层、着陆腿以及一台大型下降发动机的下级结构，专门用于月面着陆。当从月面起飞时，上升段将与下降段分离，下降段成为上升段的发射台，而上升段则依靠专用的上升发动机从月面升空进入绕月轨道。",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "800px-LM_illustration_02.png",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "下降段",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "下降段装有下降发动机及其使用的两套燃料箱和氧化剂箱。此外还装有用于发动机增压的氦气瓶、为电气系统供电的 5 组电池、下降阶段使用的着陆雷达、供航天员爬下月面的梯子，以及储水箱和载荷舱。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "上升段",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "上升段包含供航天员居住和工作的加压舱，以及绝大部分飞船操纵系统。交会雷达用于在上升阶段跟踪 CSM 并在对接时测距；外侧装有四组用于姿态和平移控制的 RCS 推力器组；顶部装有通信天线以及供 CSM 对接 LM 时使用的对接靶标。上升电池同样位于上升段内，用于在下降段分离后为飞船供电。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "控制与显示设备",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "LM-CB11-16lbl.png",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "登月舱通过各控制面板、姿态控制杆以及平移控制杆来操作。船上配备了一台与 CSM 类似的制导计算机，称为登月舱制导计算机（LGC）。两名航天员以站姿操控这艘飞船。头顶的舱门用于在对接状态下往返 CSM 与 LM，而前方的舱门则用于在月面出舱与返回舱内。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "乘组",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "飞行乘组运营主任 Martin 任命你为此次登月任务的指令长（CDR）。他指派 Thompson 先生担任你的登月舱驾驶员（LMP），Wood 先生担任你的指令舱驾驶员（CMP）。\r\n\r\nJacob Thompson 和 Hector Wood 都是美国航天计划中经验丰富的老将，曾执行过双子座和阿波罗任务。Thompson 先生执行过上一次在月球轨道测试登月舱的任务，而 Wood 先生则曾担任首次在轨道测试 CSM 的阿波罗任务指令长。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "航天员学院",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "你已被安排立即进入登月舱学院（Lunar Module Academy）受训。在尝试本战役之前，你应当先取得登月舱驾驶员资格证书。你可以在主菜单的“ACADEMY（学院）”板块中找到它，学院课程将带你熟悉驾驶登月舱完成登月任务所需掌握的一切知识。\r\n\r\n其他已经完成学院训练的航天员也在官方 Reentry Discord 社区中。独自摸索这台机器并不容易，遇到困难随时来找大家帮忙！\r\n访问 discord.gg/reentrygame 即可找到我们！\r\n\r\n可选：当你完成训练并获得登月舱驾驶员证书后，记得向其他航天员晒一晒，还能领取登月舱社区徽章哦。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "任务列表",
+            "Value": 0
+        }
+    ],
+    "Missions": [
+        {
+            "missionIndex": 0,
+            "Program": 2,
+            "FileName": "Missions/mission1.json",
+            "Title": "任务 1",
+            "CampaignProgressInfo": "土星 5 号正巍然矗立在发射台上，随时准备将乘组送入轨道乃至更远的深空。本次任务的首要目标是登陆月球并安全返回家园；然而征途漫漫，必须成功完成许多关键且复杂的机动才能抵达终点。这一切，正是这段伟大征程的起点。"
+        },
+        {
+            "missionIndex": 1,
+            "Program": 2,
+            "FileName": "Missions/mission2.json",
+            "Title": "任务 2",
+            "CampaignProgressInfo": "进入稳定的绕地轨道后，乘组必须准备地月转移入射（TLI），随后执行调姿与对接机动（TD&E），将登月舱（LM）从运载火箭中提取出来。随后两艘飞船将合为一体飞向月球。"
+        },
+        {
+            "missionIndex": 2,
+            "Program": 2,
+            "FileName": "Missions/mission3.json",
+            "Title": "任务 3",
+            "CampaignProgressInfo": "地月转移入射（TLI）点火已将 CSM 与 LM 送入飞往月球的轨道，目标近月点（Pe）高度为 60 nmi。乘组必须准备好服务推进系统（SPS）以执行月球轨道入射（LOI）点火。由于携带着登月舱作为载荷，SPS 需要付出比平时更多的推进功。这次关键点火需要乘组全神贯注，点火时长或系统配置的丝毫偏差都可能让飞船走上撞向月球的轨道。"
+        },
+        {
+            "missionIndex": 3,
+            "Program": 2,
+            "FileName": "Missions/mission4.json",
+            "Title": "任务 4",
+            "CampaignProgressInfo": "当 CSM 和 LM 处于绕月圆轨道后，下一次点火将把 CSM/LM 送入下降轨道。下降轨道入射（DOI）点火必须在正确时机执行，将近月点（Pe）降至预定落点前方 350 nmi 处的 50,000 英尺高度。随后登月舱将被激活并与 CSM 分离。"
+        },
+        {
+            "missionIndex": 4,
+            "Program": 2,
+            "FileName": "Missions/mission5.json",
+            "Title": "任务 5",
+            "CampaignProgressInfo": "登月舱（LM）已与 CSM 分离解锁，并进入独立的绕月轨道。CSM 已返回 60 nmi 圆轨道，而登月舱则必须为即将将其带往月球表面的动力下降做好准备。"
+        },
+        {
+            "missionIndex": 5,
+            "Program": 2,
+            "FileName": "Missions/mission6.json",
+            "Title": "任务 6",
+            "CampaignProgressInfo": "月球着陆圆满成功，乘组已踏上月球表面。接下来的一系列操作将把登月舱重新送回轨道，与 CSM 交会并对接。随后乘组将回到 CSM 中，并向登月舱告别。"
+        },
+        {
+            "missionIndex": 6,
+            "Program": 2,
+            "FileName": "Missions/mission7.json",
+            "Title": "任务 7",
+            "CampaignProgressInfo": "返航之旅已经开启。与登月舱分离后，乘组必须再次准备好 SPS 以执行月地转移入射（TEI）点火。TEI 点火将让乘组进入摆脱月球引力的轨道，回到绕地轨道，使其近地点（Perigee）恰好擦过地球大气层边缘。"
+        },
+        {
+            "missionIndex": 7,
+            "Program": 2,
+            "FileName": "Missions/mission8.json",
+            "Title": "任务 8",
+            "CampaignProgressInfo": "乘组正以 36,500 ft/s 的速度向地球疾驰。乘组必须确保飞船以正确的再入角切入大气层和再入界面（EI）。随后抛离服务舱（SM），指令舱（CM）将再入大气层并溅落在海洋中。"
+        }
+    ],
+    "CompletionMessage": "登月绝非易事，返航同样充满艰险。你已经完全掌握了指令/服务舱（CSM）与登月舱（LM）的全套登月任务流程。全世界再一次为你的壮举欢呼。"
+}

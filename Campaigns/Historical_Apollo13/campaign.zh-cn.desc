@@ -1,0 +1,250 @@
+{
+    "fullPathDescriptionFile": null,
+    "campaignPath": null,
+    "Title": "Apollo 13",
+    "DisplayTitle": "阿波罗 13 号",
+    "TileBackgroundImage": "tileBg.png",
+    "PageBackgroundImage": "pageBg.png",
+    "Sections": [
+        {
+            "Type": 0,
+            "Data": "太空探索节：",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "欢迎来到《REENTRY》的 Steam 太空探索节！为致敬那些曾冒着生命危险推动人类太空探索事业的先驱者，我很高兴宣布这项特别的游戏内活动。作为本次探索节的一部分，所有《REENTRY》玩家均可抢先体验“战役 5：阿波罗 13 号”，以献给探索与发现的精神。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "任务背景",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "阿波罗 13 号是美国第三次载人登月任务，将于 4 月 11 日从佛罗里达州肯尼迪航天中心发射升空，前往探索月球一片崎岖起伏的高地，并带回或许已有五十亿年历史的月岩样本。\r\n\r\n阿波罗 13 号登月舱将在月球表面停留超过 33 小时，登月乘组将两次出舱，在月面布设科学实验仪器并开展地质考察。\r\n\r\n阿波罗 13 号的着陆点位于弗拉·毛罗（Fra Mauro）高地；NASA 此前的两次登月均选在月海或“海”区域——阿波罗 11 号降落在静海，阿波罗 12 号降落在风暴洋。\r\n\r\n阿波罗 13 号原定乘组包括指令长小詹姆斯·A·洛弗尔（James A. Lovell, Jr.）、指令舱驾驶员托马斯·K·马丁利三世（Thomas K. Mattingly III），以及登月舱驾驶员小弗雷德·W·海斯（Fred W. Haise, Jr.）。\r\n\r\n然而，就在发射前两天，因指令舱驾驶员马丁利接触过风疹患者，原定担任阿波罗 13 号备份乘组的杰克·斯威格特（Jack Swigert）临危受命，晋升为主力乘组。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "主要目标",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "阿波罗 13 号的任务目标包括：\r\n1. 对弗拉·毛罗（Fra Mauro）建造区预设区域内的月质物质进行月质学考察、勘测与采样。\r\n\r\n2. 部署并激活一套阿波罗月面科学实验设备（ALSEP）。\r\n\r\n3. 提升乘组在月球环境下的作业能力。\r\n\r\n4. 对备选探测点位进行摄影测绘。\r\n\r\n阿波罗 13 号着陆点位于弗拉·毛罗环形山北侧的丘陵高地。着陆点月面坐标为南纬 3.6 度、西经 17.5 度，位于阿波罗 12 号在勘测者 3 号环形山（Surveyor III crater）着陆点以东约 95.6 海里处。\r\n\r\n土星 5 号运载火箭排空的第三级将被引导在登月前撞击月球表面，其撞击信号将由阿波罗 12 号宇航员于去年十一月安放的月震仪记录下来。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "乘组成员",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "洛弗尔是美国海军上校，斯威格特是美国空军飞行员，海斯是文职试飞员，而马丁利是海军少校。\r\n\r\n指令舱命名为 Odyssey（奥德赛号），登月舱命名为 Aquarius（水瓶座号）。\r\n",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "航天学院",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "在尝试本战役之前，你应当先取得指令舱驾驶员认证与登月舱驾驶员认证。你可以在主菜单的“学院（ACADEMY）”版块中找到相关课程，它会带你全面掌握指挥一次登月任务所需的所有飞船操作知识。\r\n\r\n强烈建议在挑战本战役之前，先完成战役 III（指令/服务舱 CSM）和战役 IV（登月舱 LM）。\r\n\r\n你也可以在《REENTRY》官方 Discord 社群中找到其他已经毕业的宇航员。独自啃下这套系统绝非易事，遇到困难尽管求助！\r\n前往：discord.gg/reentrygame 找到我们！\r\n\r\n可选：当你完成考核并取得登月舱驾驶员认证后，记得告诉你的宇航员伙伴们，这样你还可以领取登月舱社区徽章。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "重要提示",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "除非任务指令（Mission Commands）明确要求，否则不要自行 RUN 检查单。任务指令会一步步带你完成全部所需操作。本战役旨在沉浸式重现阿波罗 13 号任务中的关键阶段与机动操作。我已竭尽全力，让你能够在《REENTRY》中亲身体验阿波罗 13 号的这段历程。任务中大量使用了真实历史录音，整体流程基本按事件发生的先后顺序推进。\r\n\r\n整段旅程被拆分为多个任务，每个任务时长约 30 分钟至 2 小时不等。\r\n\r\n每个章节都会为你提供所需的所有检查单。需要时它们会出现在任务面板（Mission Pad）中，部分程序则需要与任务控制中心协同执行。部分章节还会提示你打开飞行文件（SHIFT+M），查阅当年乘组使用的真实飞行计划与检查单。\r\n\r\n这是一项高度复杂、环环相扣的任务；为了让你能在《REENTRY》中完整体验这一历程，即便某些真实程序未获游戏原生直接模拟/支持，我也专门设计了相应的机动与操作流程，将它们融入战役之中。\r\n",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "致谢",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "任务通话文本：\r\nApollo 13, Apollo Flight Journal\r\nDavid Woods, Johannes Kemppanen, Alexander Turhanov 与 Lennox J. Waugh\r\n\r\n音频素材：\r\n全程采用原始历史录音（https://archive.org/details/Apollo13Audio）。特别感谢 lunarmodule5 与 Johannes Kemppanen 协助寻找缺失片段。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "任务列表",
+            "Value": 0
+        }
+    ],
+    "Missions": [
+        {
+            "missionIndex": 0,
+            "Program": 2,
+            "FileName": "Missions/mission1.json",
+            "Title": "I - 上升段",
+            "CampaignProgressInfo": "土星 5 号矗立在发射台上，阿波罗 13 号乘组正在为飞行的第一阶段——上升段准备驾驶舱。"
+        },
+        {
+            "missionIndex": 1,
+            "Program": 2,
+            "FileName": "Missions/mission2.json",
+            "Title": "II - 入轨段",
+            "CampaignProgressInfo": "在上升段出现轻微偏差后，阿波罗 13 号乘组正按入轨后检查单配置飞船，以适应轨道飞行任务。"
+        },
+        {
+            "missionIndex": 2,
+            "Program": 2,
+            "FileName": "Missions/mission3.json",
+            "Title": "III - 地月转移入射 (TLI)",
+            "CampaignProgressInfo": "阿波罗 13 号乘组已完成大部分入轨后检查单，正在为即将到来的地月转移入射点火做准备——这次点火将把飞船送往月球。"
+        },
+        {
+            "missionIndex": 3,
+            "Program": 2,
+            "FileName": "Missions/mission4.json",
+            "Title": "IV - 调姿与对接 (T&D)",
+            "CampaignProgressInfo": "阿波罗 13 号正在前往月球的途中，需要与 S-IVB 火箭级对接并将登月舱提取出来。登月舱将在任务后期用于降落弗拉·毛罗高地。"
+        },
+        {
+            "missionIndex": 4,
+            "Program": 2,
+            "FileName": "Missions/mission5.json",
+            "Title": "V - 惯性滑行",
+            "CampaignProgressInfo": "登月舱已从 S-IVB 中成功提取。S-IVB 将独自飞向月球，并按计划在登月前撞击月面。乘组将为漫长的地月飞行做好准备。"
+        },
+        {
+            "missionIndex": 5,
+            "Program": 2,
+            "FileName": "Missions/mission6.json",
+            "Title": "VI - 中途修正 2 (MCC-2)",
+            "CampaignProgressInfo": "需要进行一次中途轨道修正点火，以修整奔月弹道并瞄准近月点，为月球轨道入射做准备。"
+        },
+        {
+            "missionIndex": 6,
+            "Program": 2,
+            "FileName": "Missions/mission7.json",
+            "Title": "VII - 惯性滑行",
+            "CampaignProgressInfo": "乘组正在飞船上执行日常内务整理操作，而飞船正离我们称为地球的那片绿洲越来越远。"
+        },
+        {
+            "missionIndex": 7,
+            "Program": 2,
+            "FileName": "Missions/mission8.json",
+            "Title": "VIII - 休斯敦",
+            "CampaignProgressInfo": "乘组距离月球越来越近，并计划直接从飞船上向地球进行一场电视直播！"
+        },
+        {
+            "missionIndex": 8,
+            "Program": 2,
+            "FileName": "Missions/mission9.json",
+            "Title": "IX - 救生艇",
+            "CampaignProgressInfo": "指令舱已严重受损瘫痪，乘组正在寻找生还方案。"
+        },
+        {
+            "missionIndex": 9,
+            "Program": 2,
+            "FileName": "Missions/mission10.json",
+            "Title": "X - 自由返回轨道",
+            "CampaignProgressInfo": "指令舱已被彻底断电，登月舱则充当起救生艇。任务控制中心与乘组正在研究返航路径及各项备选方案。"
+        },
+        {
+            "missionIndex": 10,
+            "Program": 2,
+            "FileName": "Missions/mission11.json",
+            "Title": "XI - 极限降耗",
+            "CampaignProgressInfo": "登月已不再是本次任务的焦点，眼下的核心是如何设法平安回家。这艘伤痕累累的飞船依然沿着奔月轨道飞行，正离月球越来越近。"
+        },
+        {
+            "missionIndex": 11,
+            "Program": 2,
+            "FileName": "Missions/mission12.json",
+            "Title": "XII - 飞越月球",
+            "CampaignProgressInfo": "阿波罗 13 号乘组已接近月球，必须为把他们送回家的关键点火做好准备。"
+        },
+        {
+            "missionIndex": 12,
+            "Program": 2,
+            "FileName": "Missions/mission13.json",
+            "Title": "XIII - 关闭电源",
+            "CampaignProgressInfo": "在成功完成近月点后加 2 小时（Pc+2）点火后，乘组必须关闭登月舱多余电源以尽可能降低消耗。"
+        },
+        {
+            "missionIndex": 13,
+            "Program": 2,
+            "FileName": "Missions/mission14.json",
+            "Title": "XIV - 返航规划",
+            "CampaignProgressInfo": "指令长洛弗尔正在与任务控制中心商讨并规划返航方案。"
+        },
+        {
+            "missionIndex": 14,
+            "Program": 9000,
+            "FileName": "Missions/cutscene_9200.json",
+            "Title": "XV - 二氧化碳适配器",
+            "CampaignProgressInfo": "乘组必须动手拼装一套二氧化碳过滤适配器，以防座舱内 CO2 浓度升至致命水平。"
+        },
+        {
+            "missionIndex": 15,
+            "Program": 2,
+            "FileName": "Missions/mission16.json",
+            "Title": "XVI - 奥德赛号主母线 B",
+            "CampaignProgressInfo": "是时候检查一下 MNB（主母线 B）的情况了。"
+        },
+        {
+            "missionIndex": 16,
+            "Program": 2,
+            "FileName": "Missions/mission17.json",
+            "Title": "XVII - 诡异爆裂声",
+            "CampaignProgressInfo": "乘组刚刚核实了奥德赛号的主母线 B，但在返回地球的途中又遭遇了新的突发状况。"
+        },
+        {
+            "missionIndex": 17,
+            "Program": 2,
+            "FileName": "Missions/mission18.json",
+            "Title": "XVIII - 再入走廊",
+            "CampaignProgressInfo": "乘组当前切入角度过浅，必须执行一次中途轨道修正点火，将近地点（Pe）拉回大气层内。"
+        },
+        {
+            "missionIndex": 18,
+            "Program": 2,
+            "FileName": "Missions/mission19.json",
+            "Title": "XIX - 为奥德赛号充电",
+            "CampaignProgressInfo": "乘组已完成再入轨道修正点火，必须开始着手照料指令/服务舱（CSM）了。"
+        },
+        {
+            "missionIndex": 19,
+            "Program": 2,
+            "FileName": "Missions/mission20.json",
+            "Title": "XX - 返航方案",
+            "CampaignProgressInfo": "乘组仍在等待再入计划以及指令舱再入操作程序。"
+        },
+        {
+            "missionIndex": 19,
+            "Program": 2,
+            "FileName": "Missions/mission21.json",
+            "Title": "XXI - 指令舱操作程序",
+            "CampaignProgressInfo": "乘组即将接收指令舱（CM）的加电重启操作程序。"
+        },
+        {
+            "missionIndex": 20,
+            "Program": 2,
+            "FileName": "Missions/mission22.json",
+            "Title": "XXII - 最终中途修正",
+            "CampaignProgressInfo": "最终中途轨道修正（MCC）。"
+        },
+        {
+            "missionIndex": 21,
+            "Program": 2,
+            "FileName": "Missions/mission23.json",
+            "Title": "XXIII - 再入大气层",
+            "CampaignProgressInfo": "乘组正处于这场生死救援任务的最后冲刺阶段。"
+        }
+    ],
+    "CompletionMessage": "恭喜你完成阿波罗 13 号战役！",
+    "Hidden": true
+}

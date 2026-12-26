@@ -1,0 +1,78 @@
+{
+    "fullPathDescriptionFile": null,
+    "campaignPath": null,
+    "Title": "Mercury-Redstone 4",
+    "DisplayTitle": "水星-红石 4 号",
+    "TileBackgroundImage": "",
+    "PageBackgroundImage": "pageBg.png",
+    "Sections": [
+        {
+            "Type": 0,
+            "Data": "任务目标",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "1. 让航天员完整体验一次短暂但完整的太空飞行，包括发射升空、动力飞行段、失重飞行段（约 5 分钟）、再入大气层以及着陆阶段。\r\n2. 评估航天员在太空飞行中作为系统操作单元的能力，包括在制动点火前、点火期间和点火后手动控制飞船姿态，以及在飞行期间进行语音通信。\r\n3. 研究航天员在太空飞行中的生理反应。\r\n4. 验证爆炸驱动式侧面应急出舱门。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "飞行计划",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "00:00 - 发射升空\r\n00:30 - 系统状态报告\r\n01:00 - 系统状态报告\r\n01:15 - 座舱压力报告\r\n01:30 - 系统状态报告\r\n02:00 - 系统状态报告\r\n02:23 - 运载火箭发动机关机与逃逸塔分离，将 RETRO JETTISON（制动包抛离）开关拨至 OFF 位\r\n02:33 - 飞船与运载火箭分离\r\n02:38 - 飞船在自动驾驶仪控制下调姿转向飞行姿态\r\n03:00 - 飞行控制权从自动驾驶仪切换至手动比例控制系统，并评估该系统。\r\n04:00 - 以地平线为姿态基准，飞船向左偏航 45 度\r\n05:10 - 手动点燃制动火箭\r\n05:35 - 预备制动包抛离系统（ARM），飞行控制从手动比例控制系统切换至速率指令控制系统，无线电发射机从 UHF 切换至 HF\r\n06:10 - 抛离制动火箭包\r\n06:40 - 潜望镜自动收回（在《Reentry》中可能会稍晚触发），飞船调整至再入姿态。\r\n07:00 - 通信切回 UHF 发射机\r\n07:46 - 开始再入大气层\r\n09:41 - 引导伞展开，通气管打开，启动应急流量供氧\r\n10:13 - 主着陆降落伞展开\r\n15:37 - 溅落着水",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "flightplan.png",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "任务详情",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "指令长：Virgil I. \"Gus\" Grissom\r\n飞船名称：Liberty Bell 7\r\n运载火箭：红石 (Redstone) 火箭\r\n任务剖面：亚轨道飞行\r\n\r\n1961 年 3 月 7 日：飞船运抵佛罗里达州卡纳维拉尔角空军基地 S 号机库\r\n1961 年 7 月 18 日：原定发射日期\r\n1961 年 7 月 19 日：第二次发射尝试，于 T-10 分钟因天气恶劣取消\r\n计划发射时间：1961 年 7 月 21 日 07:20 AM EST\r\n倒计时开始：1961 年 7 月 20 日 6:00 AM EST\r\n进入飞船座舱：1961 年 7 月 21 日 08:58 UTC\r\n发射时间：1961 年 7 月 21 日 12:20:36 UTC（此前因舱门 70 颗螺栓之一出现问题而短暂暂停）。\r\n\r\n任务起点：\r\nT-15 分钟，准备进行最终检查\r\n\r\n",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "重要提示",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "除非任务指令另有明确说明，否则请勿使用 RUN 功能执行检查单。任务指令会引导你完成所有必要操作。这是一个历史任务，旨在尽最大可能在游戏机制限制内还原真实飞行过程。\r\n\r\n《Reentry》设计了一个包含水星飞船所有主要功能的通用座舱。诸如电压、电流、弹道细节等部分读数可能与真实录音有所不同。\r\n\r\n完成主任务即可解锁“任务控制中心联机版 (Mission Control Live)”，该版本已移除任务内预设通信对话。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "任务列表",
+            "Value": 0
+        }
+    ],
+    "Missions": [
+        {
+            "missionIndex": 0,
+            "Program": 0,
+            "FileName": "Missions/libertybell7.json",
+            "Title": "MR-4：Liberty Bell 7",
+            "CampaignProgressInfo": "按现实飞行过程还原的历史任务。"
+        },
+        {
+            "missionIndex": 1,
+            "Program": 0,
+            "FileName": "Missions/libertybell7mcc.json",
+            "Title": "MR-4：Liberty Bell 7 (MCC)",
+            "CampaignProgressInfo": "这是专为单人自由飞行或启用在线任务控制中心的多人联机模式设计的自由游玩版本。所有预设任务通信均已移除。"
+        }
+    ],
+    "CompletionMessage": "",
+    "Hidden": true
+}

@@ -1,0 +1,129 @@
+{
+    "fullPathDescriptionFile": null,
+    "campaignPath": null,
+    "ID": "63b0617d-07cb-4e8b-bc8e-5065cc05321e",
+    "Title": "Campaign 1:  Orbital Survival",
+    "DisplayTitle": "战役 1：轨道生存",
+    "TileBackgroundImage": "tileBg.png",
+    "PageBackgroundImage": "pageBg.png",
+    "Sections": [
+        {
+            "Type": 0,
+            "Data": "太空之梦",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "世世代代以来，我们一直仰望星空，传颂着点缀夜空的古老星座传说。数百年间，这些远在数百万光年之外、恒定不变的遥远星光，一直指引着世界各地的航海家前行。沉醉于宇宙的未知与浩瀚，无数哲学家与科学家倾尽毕生心血，探寻它存在的奥秘。\r\n\r\n近年来工程、技术与科研的飞跃发展，终于让我们有机会亲手解答那些曾只存在于梦中的问题——飞向太空。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "火箭",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "经过改装的洲际弹道导弹可以将人造卫星送入太空。1957 年 10 月 4 日，苏联（USSR）成功将名为“斯普特尼克 1 号”（Sputnik 1）的卫星送入绕地轨道，使其成为人类第一颗人造地球卫星。这颗结构简洁轻巧的卫星搭载了一台无线电发射机，在电池耗尽前持续发回了三周信号，并于两个月后再入大气层烧毁。",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "Sputnik_asm.png",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "大受震撼的美国（US）随即组建了后来发展为 NASA 的机构，以加速本国的太空探索进程。1958 年 1 月 31 日，“探险者 1 号”（Explorer 1）搭乘“朱诺”（Juno）运载火箭成功升空。其搭载的宇宙射线探测器首次发现了范艾伦辐射带。它在电池耗尽前传回了近四个月的观测数据，并在轨道上停留了约 12 年才再入大气层。",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "explorer1.png",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "太空竞赛",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "随着斯普特尼克 1 号的发射，苏联与美国之间围绕航天领域各项“人类首次”的竞争正式拉开帷幕。美国此时已处于落后位置，载人航天随即成为下一个争夺的目标。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "水星计划",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "水星计划（Project Mercury）是首个以将航天员送入轨道并安全返回为目标的官方太空计划。经历了漫长且严苛残酷的选拔测试后，你终于接到了那通祝贺电话，得知自己入选成为驾驶水星太空舱的航天员之一。来自试飞员中队的战友 Patrick（外号“Rad”）也同样入选了这支队伍。\r\n",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "水星航天器",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "水星航天器由以下部分组成：仅能容纳一名航天员的加压乘员舱（1）、用于脱离轨道返回地球的制动火箭包（2）、用于抵御再入大气层高温的防热盾（3）、收纳着陆降落伞的回收舱（4）、用于通信的天线舱段及用于航天器定向的地平仪扫描器（5），以及在发射中止时把太空舱安全带离故障运载火箭的发射逃逸系统（6）。",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "theSpacecraft.png",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "水星学院",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "开启本战役的首要条件是完成水星学院（Mercury Academy）的训练课程。学院入口位于主菜单中，它将手把手带你熟悉驾驶这艘全新飞船所需的全部操作细节。在学院受训期间，建议你也备好一本《Reentry 水星飞行手册》，以便更深入地理解训练中操练的各个系统。\r\n\r\n可选步骤：一旦完成考核并获得水星飞行员认证证书，不妨到 Reentry 官方 Discord 群组向你的航天员同伴们报个喜——许多《Reentry》航天员都聚集在那里。群组地址：discord.gg/reentrygame。",
+            "Value": 0
+        }
+    ],
+    "Missions": [
+        {
+            "missionIndex": 0,
+            "Program": 0,
+            "FileName": "Missions/mission1.json",
+            "Title": "舱内检查",
+            "CampaignProgressInfo": "1961 年 4 月 1 日：我们计划在五月初执行发射。你已被选定为人类历史上第一位踏上太空之旅的航天员。"
+        },
+        {
+            "missionIndex": 0,
+            "Program": 0,
+            "FileName": "Missions/mission2.json",
+            "Title": "迈向太空",
+            "CampaignProgressInfo": "苏联又一次抢在了我们前面，但我们仍有一次至关重要的飞行任务即将启程。1961 年 5 月 5 日：发射日。"
+        },
+        {
+            "missionIndex": 0,
+            "Program": 0,
+            "FileName": "Missions/mission3.json",
+            "Title": "进入轨道",
+            "CampaignProgressInfo": "航天员 Patrick 成功执行了第二次水星-红石亚轨道任务，验证了既定目标。而苏联已经将宇航员送入了地球轨道，是时候追赶他们的脚步了。"
+        },
+        {
+            "missionIndex": 0,
+            "Program": 0,
+            "FileName": "Missions/mission4.json",
+            "Title": "长途飞行",
+            "CampaignProgressInfo": "你上一次的飞行对整个计划而言是巨大的成就，你也因此成为了国家英雄。但现在是时候再次升空了。你的下一次飞行将绕地球飞行 6 圈。"
+        },
+        {
+            "missionIndex": 0,
+            "Program": 0,
+            "FileName": "Missions/mission5.json",
+            "Title": "夏威夷",
+            "CampaignProgressInfo": "宇宙神运载火箭的一次异常故障引发了发射中止，并导致火箭损毁。这让计划遭遇了一点挫折，但我们现在已经重回正轨。自那之后，航天员 Patrick 成功完成了与你相同的任务，目前保持着太空停留时间最长纪录。"
+        }
+    ],
+    "CompletionMessage": "随着水星计划最后一次飞行顺利完成——你在那次任务中绕地球飞行了 24 圈——各方一致决定将所有资源投入到下一代太空计划以及奔向月球的征程中。水星计划圆满达成了既定目标，部分水星航天员也将在双子座计划中延续他们的航天生涯。"
+}

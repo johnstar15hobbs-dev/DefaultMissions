@@ -1,0 +1,203 @@
+{
+    "fullPathDescriptionFile": null,
+    "campaignPath": null,
+    "ID": "7cf11756-3e44-470e-ab89-d6cded6bd37d",
+    "Title": "Campaign 3: Dark Side of the Moon",
+    "DisplayTitle": "第 3 战役：月球背面",
+    "TileBackgroundImage": "tileBg.png",
+    "PageBackgroundImage": "pageBg.png",
+    "Sections": [
+        {
+            "Type": 0,
+            "Data": "月球",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "月球从未如此触手可及。双子座计划已经成功搭建了通往月球所需的技术桥梁。依托有史以来建造的最庞大火箭，搭载着凝聚人类最尖端飞行科技的飞船，三名航天员组成的乘组将向月球发起首次远征。\r\n\r\n然而要抵达那里，仍有无数环节不容有失。阿波罗指令舱尚未经过载人飞行验证，而真正用于月面着陆的登月舱更是早已严重延期。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "土星 5 号",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "用于将阿波罗飞船送入地球轨道并推向月球的火箭（运载器）便是土星 5 号 (Saturn V)。它由三个主要箭级组成：S-IC、S-II 和 S-IVB。\r\n",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "SaturnV_S-IC.png",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "第一级（S-IC，“S-1-C”）由五台 F-1 发动机组成，负责将整枚火箭托举穿越稠密大气层。五台 F-1 发动机的总推力高达 7,500,000 磅力。中央发动机固定安装，外围四台发动机则可通过万向节摆动以提供姿态控制。\r\n",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "SaturnV_S-II.png",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "第二级（S-II，“S-2”）由五台 J-2 发动机驱动，总推力为 1,000,000 磅力，负责将箭体加速穿过高层大气。\r\n",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "SaturnV_S-IVB.png",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "第三级（S-IVB，“S-4-B”）由一台 J-2 发动机驱动，推力为 200,000 磅力。该发动机将点火两次：一次在上升阶段，另一次则将飞船送入奔月轨道（这一程序被称为地月转移入射，即 TLI）。它同时还承载着登月舱及飞船适配器。\r\n\r\n在 TLI 后 S-IVB 分离之前，辅助推进系统 (APS) 将一直作为主姿态控制系统使用。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "阿波罗飞船",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "一艘名为指令与服务舱 (CSM) 的全新飞船已经研制成功。它由两大部分组成：指令舱 (CM) 和服务舱 (SM)。阿波罗土星 5 号运载火箭将把飞船送入地球轨道并推上奔月航线。飞船随后与运载火箭分离，继续绕月飞行并踏上返地航程。就在再入大气层前，服务舱将分离抛离，指令舱独自再入并溅落于大洋之中。\r\n\r\n在穿越大气层的上升阶段，一旦发生紧急情况，发射逃逸系统 (LES) 将负责把指令舱及其乘组从故障火箭上安全拽离。",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "ApolloSpacecraftDiagram.png",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "指令舱",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "指令舱在一个加压舱段内容纳三名航天员，并配备了整个航程所需的设备舱、操控界面、显示仪表和各类系统。它拥有独立电源系统，以及在再入大气层期间所需的反作用控制系统 (RCS)。\r\n\r\n此外，它还设有一道前向对接口舱门，待登月舱研制完成后，将用于进出登月舱。",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "Command_Module_diagram.png",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "服务舱",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "服务舱 (SM) 是飞船的非加压舱段，装载着长期探月任务所必需的各类关键设备。它搭载着主电力系统（燃料电池）、反应物储箱、服务推进系统 (SPS) 及其全部组件。SPS 是飞船的主发动机，用于执行所有重大变轨点火。此外，SM 还搭载用于姿态控制与平移控制的主反作用控制系统 (RCS)。",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "Service_Module_diagram.png",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "发射逃逸系统",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "发射逃逸塔又回归了。工程团队决定不再采用双子座计划的弹射座椅方案，而是回归类似水星计划的逃逸塔设计。\r\n\r\n在阿波罗土星 5 号火箭发射和上升阶段，如果火箭发生故障，逃逸塔可将指令舱从火箭顶部拉离，随即执行紧急下降与溅落。土星 5 号发射共有五种中止模式，其中前三种模式都将动用 LES。在 S-IC 一级分离后，不再需要的 LES 也会随抛离程序脱落。",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "Launch_escape_system_diagram.png",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "控制与显示系统",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "用于操纵飞船的控制与显示设备均位于指令舱内。这里密布着数百个断路器、开关和旋钮，用于配置并操作飞船。一台名为阿波罗制导计算机 (AGC) 的尖端通用计算机担任主制导核心。以光学系统为“眼”，以惯性测量单元 (IMU) 为“足”，AGC 能够在乘组和任务控制中心的配合下，从发射到再入全程导航并机动控制飞船。",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "Apollo_Command_Module_Main_Control_Panel.png",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "学院训练",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "作为一名经验丰富的资深航天员，你飞过水星号和双子座号飞船，具备在最严峻紧急状况下化险为夷的技术与心智，媒体理所当然地期待在阿波罗计划的座舱中看到你的身影。\r\n\r\n飞行乘组行动主任 Martin 已任命你担任第二次阿波罗任务的指令长，该任务原定旨在地球轨道测试飞船与登月舱。\r\n\r\n如同在双子座计划中一样，老练的航天员 Aaron 将继续与你并肩作战，担任指令舱驾驶员 (CMP)；而一直刻苦训练准备首次飞天的 Lodkins 也将加入乘组，担任登月舱驾驶员 (LMP)。\r\n\r\n要在十年内实现登月目标，肩上的担子无比沉重。因此，通往月球着陆道路上的每一次阿波罗任务都必须成功。\r\n\r\n你已被安排立即进入阿波罗指令舱学院开始训练。在尝试本战役前，你应当先取得指令舱驾驶员认证。学院位于主菜单的 \"ACADEMY\"（学院）板块中，它会带你全面掌握担任任务指令长所需的所有飞船知识。\r\n\r\n在官方 Reentry Discord 群组中也能找到其他已经从学院毕业的航天员。独自啃透这艘飞船并不容易，遇到困难时欢迎随时向大家求助！\r\n访问 discord.gg/reentrygame 即可找到我们！\r\n\r\n可选成就：完成训练并获得指令舱驾驶员证书后，别忘了告诉其他航天员，这样你还能领取阿波罗指令舱社区徽章。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "任务列表",
+            "Value": 0
+        }
+    ],
+    "Missions": [
+        {
+            "missionIndex": 0,
+            "Program": 9000,
+            "FileName": "Missions/cutscene_9100.json",
+            "Title": "全流程演练",
+            "CampaignProgressInfo": "Patrick 指令长已系好安全带，与他的乘组一起整装待发，正在进行首次载人阿波罗飞行的发射前测试演练！"
+        },
+        {
+            "missionIndex": 1,
+            "Program": 2,
+            "FileName": "Missions/mission1.json",
+            "Title": "后备乘组",
+            "CampaignProgressInfo": "人们从首次阿波罗任务及其乘组的悲痛损失中吸取了惨痛教训。经过全面改进的全新“Block II”型指令舱现已装上阿波罗飞船，在发射台严阵以待。作为本次飞行的后备乘组，你将负责为主乘组进舱准备好座舱。"
+        },
+        {
+            "missionIndex": 2,
+            "Program": 2,
+            "FileName": "Missions/mission2.json",
+            "Title": "750 万磅推力",
+            "CampaignProgressInfo": "首次载人阿波罗任务取得了圆满成功！然而，登月舱出现了多次延期，无法赶在你们的任务前完工。所有登月舱测试均已改期至另一次任务。由于指令舱已在地球轨道完成验证，决策层没有取消或推迟你们的任务，而是决定直接将你们的目的地定为——月球。"
+        },
+        {
+            "missionIndex": 3,
+            "Program": 2,
+            "FileName": "Missions/mission3.json",
+            "Title": "扬帆起航",
+            "CampaignProgressInfo": "乘组已成功上升进入地球停泊轨道，并完成了飞船的入轨构型配置。接下来的关键程序将把飞船送上奔向月球的漫长航程。"
+        },
+        {
+            "missionIndex": 4,
+            "Program": 2,
+            "FileName": "Missions/mission4.json",
+            "Title": "信号丢失",
+            "CampaignProgressInfo": "舷窗外的月球正迅速变大，乘组必须抓紧准备月球轨道入射 (LOI) 点火。"
+        },
+        {
+            "missionIndex": 5,
+            "Program": 2,
+            "FileName": "Missions/mission5.json",
+            "Title": "工程师的推力",
+            "CampaignProgressInfo": "乘组已准备好踏上归途。"
+        },
+        {
+            "missionIndex": 6,
+            "Program": 2,
+            "FileName": "Missions/mission6.json",
+            "Title": "炽热归途",
+            "CampaignProgressInfo": "乘组正沿着滑行轨道飞向地球，必须竭尽全力将再入角修正至约 6.5 度。"
+        }
+    ],
+    "CompletionMessage": "恭喜完成本战役！"
+}

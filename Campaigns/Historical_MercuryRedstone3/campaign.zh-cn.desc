@@ -1,0 +1,78 @@
+{
+    "fullPathDescriptionFile": null,
+    "campaignPath": null,
+    "Title": "Mercury-Redstone 3",
+    "DisplayTitle": "水星-红石 3 号",
+    "TileBackgroundImage": "",
+    "PageBackgroundImage": "pageBg.png",
+    "Sections": [
+        {
+            "Type": 0,
+            "Data": "任务目标",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "1. 让航天员完整体验一次短暂但完整的太空飞行，包括发射升空、动力飞行段、失重飞行段（约 5 分钟）、再入大气层以及着陆阶段。\r\n2. 评估航天员在太空飞行中作为系统操作单元的能力，包括在制动点火前、点火期间和点火后手动控制飞船姿态，以及在飞行期间进行语音通信。\r\n3. 研究航天员在太空飞行中的生理反应。\r\n4. 回收航天员与飞船。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "飞行计划",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "00:00 - 发射升空\r\n01:24 - 压力检查，最大动压 (Max-Q)\r\n02:22 - 运载火箭关机与逃逸塔分离\r\n02:32 - 飞船分离与潜望镜展开\r\n02:37 - 调姿转向\r\n03:10 - 使用 ASCS 进行手动控制测试\r\n 逐轴接管手动控制：\r\n A) 手动俯仰，从 -14.5 度到 -34 度，再回到 -14.5 度\r\n B) 手动偏航，向左至 -10 度，再回到 0 度\r\n C) 手动滚转，向左至 -10 度，再回到 0 度\r\n\r\n03:50 - 在轨道姿态下（俯仰 -14 度，偏航 0 度，滚转 0 度）通过潜望镜目视观测\r\n04:44 - 启动制动点火程序，返回制动点火姿态（俯仰 -34 度，偏航 0 度，滚转 0 度）\r\n05:14 - 全轴手动控制下执行制动点火\r\n06:14 - 抛离制动火箭包\r\n06:15 - HF（高频）无线电检查\r\n06:20 - 使用 FBW（电传操纵）进入再入姿态（俯仰 +34 度，偏航 0 度，滚转 0 度）\r\n06:44 - 潜望镜收回（在《Reentry》中会在 0.05g 过载时自动触发）\r\n07:48 - 潜望镜收回，0.05g 过载\r\n08:20 - 最大再入过载\r\n09:38 - 引导伞展开\r\n10:15 - 主降落伞展开\r\n15:22 - 溅落着水（在《Reentry》中时间略有偏差，仍在调校中）",
+            "Value": 0
+        },
+        {
+            "Type": 2,
+            "Data": "flightplan.png",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "任务详情",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "指令长：Alan Shepard\r\n飞船名称：Freedom-7\r\n运载火箭：红石 (Redstone) 火箭\r\n任务剖面：亚轨道飞行\r\n\r\n计划发射时间：1961 年 5 月 5 日 07:20 AM EST\r\n倒计时开始：1961 年 5 月 4 日约 8:30 PM EST\r\n进入飞船座舱：1961 年 5 月 5 日 05:15 AM EST (06:15 EDT)\r\n非计划延误：07:05 EST 因等待云层消散及修复故障电源而推迟 1 小时\r\n倒计时恢复后不久，戈达德太空飞行中心的系统重启导致了进一步延误。\r\n\r\n任务起点：\r\nT-15 分钟，准备进行最终检查\r\n",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "重要提示",
+            "Value": 0
+        },
+        {
+            "Type": 1,
+            "Data": "除非任务指令另有明确说明，否则请勿使用 RUN 功能执行检查单。任务指令会引导你完成所有必要操作。这是一个历史任务，旨在尽最大可能在游戏机制限制内还原真实飞行过程。\r\n\r\n《Reentry》设计了一个包含水星飞船所有主要功能的通用座舱。诸如电压、电流、弹道细节等部分读数可能与真实录音有所不同。\r\n\r\n完成主任务即可解锁“任务控制中心联机版 (Mission Control Live)”，该版本已移除任务内预设通信对话。",
+            "Value": 0
+        },
+        {
+            "Type": 0,
+            "Data": "任务列表",
+            "Value": 0
+        }
+    ],
+    "Missions": [
+        {
+            "missionIndex": 0,
+            "Program": 0,
+            "FileName": "Missions/freedom7.json",
+            "Title": "MR-3：Freedom 7",
+            "CampaignProgressInfo": "水星计划的首次飞行任务"
+        },
+        {
+            "missionIndex": 1,
+            "Program": 0,
+            "FileName": "Missions/freedom7mcc.json",
+            "Title": "MR-3：Freedom 7 (MCC)",
+            "CampaignProgressInfo": "这是专为单人自由飞行或启用在线任务控制中心的多人联机模式设计的自由游玩版本。所有预设任务通信均已移除。"
+        }
+    ],
+    "CompletionMessage": "",
+    "Hidden": true
+}
